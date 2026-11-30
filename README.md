@@ -25,6 +25,14 @@ It uses Python's standard library for its core functionality.
 - Windows, Linux, or macOS.
 - Network connection for online MAC vendor lookups.
 
+### Required dependencies
+
+Install the required `networks-cmd` package from PyPI:
+
+```bash
+pip install networks-cmd
+```
+
 ### Optional dependencies
 
 Some features require additional packages:
@@ -34,7 +42,7 @@ pip install qrcode
 pip install wifi-qrcode-generator
 ```
 
-The Wi-Fi QR feature also requires the `networks_cmd` module.
+The Wi-Fi QR feature requires the `networks-cmd` module.
 
 The main network identification and scanning features do not require third-party Python packages.
 
@@ -356,3 +364,5 @@ Add your preferred open-source license here.
 ---
 
 **IpTyper — Network visibility from your terminal.**
+
+# YOU CAN CONVERT IP TYPER INTO A WINDOWS EXECUTABLE (.EXE)!
